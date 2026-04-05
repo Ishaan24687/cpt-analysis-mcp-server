@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "cpt-analysis": {
+      "command": "python",
+      "args": [
+        "-m",
+        "src.server"
+      ],
+      "cwd": "C:\\Users\\ext.ishaan.gupta\\cpt-analysis-mcp-server",
+      "env": {
+        "CPT_DB_PATH": "C:\\Users\\ext.ishaan.gupta\\cpt-analysis-mcp-server\\cpt_analysis.db"
+      }
+    }
+  }
+}

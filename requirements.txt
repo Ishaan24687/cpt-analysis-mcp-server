@@ -1,0 +1,4 @@
+mcp[cli]>=1.2.0
+sqlite3-api>=2.0.0
+pandas>=2.0.0
+numpy>=1.24.0
